@@ -1,0 +1,16 @@
+# Ignorar build e executáveis
+build/
+dist/
+*.spec
+*.exe
+
+# Ignorar pastas de processamento
+audios_convertidos/
+Entrada/
+
+# Ignorar caches
+__pycache__/
+*.pyc
+
+# Ignorar o ffmpeg se for baixado localmente
+ffmpeg.exe

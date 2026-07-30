@@ -1,0 +1,18 @@
+COMO USAR O CONVERSOR DE VÍDEO PARA ÁUDIO
+
+1. Preparação (Recomendado):
+   - Para maior facilidade, baixe o "ffmpeg.exe" oficial e coloque-o na mesma pasta onde está o arquivo "ConversorVideoParaAudio.exe".
+   - Caso não coloque o "ffmpeg.exe" na pasta, o programa tentará usar uma versão já instalada no seu sistema (no PATH).
+
+2. Preparação de arquivos:
+   - Coloque o executável "ConversorVideoParaAudio.exe" em uma pasta de sua escolha.
+   - Coloque todos os arquivos de vídeo (.mp4, etc.) que deseja converter dentro da pasta "Entrada" (o programa criará esta pasta automaticamente na primeira execução, se ela ainda não existir).
+
+3. Execução:
+   Dê um clique duplo no arquivo "ConversorVideoParaAudio.exe".
+
+4. Resultado:
+   O programa buscará os vídeos exclusivamente na pasta "Entrada". Ele criará automaticamente uma subpasta chamada "audios_convertidos" dentro dessa mesma pasta, contendo todos os arquivos convertidos em .mp3.
+
+5. Finalização:
+   Após a conclusão, a janela solicitará "Pressione Enter para sair...". Ao pressionar, ela fechará. Seus arquivos de áudio estarão prontos na pasta "audios_convertidos" para serem utilizados na sua ferramenta de transcrição.
